@@ -31,20 +31,39 @@ void pick_max() {
     (void)m;
 }
 
+void digit_product() {
+    int n = 2345;
+    int product = 1;
+    while (n > 0) {
+        product *= (n % 10);
+        n /= 10;
+    }
+    (void)product;
+}
+
+void geometric_sum() {
+    int acc = 0;
+    int term = 1;
+    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
+    (void)acc;
+}
+
 extern "C" int amber_grove();
-extern "C" void quiet_beacon();
-extern "C" void verdant_signal();
-extern "C" void serene_orbit();
-extern "C" void cedar_beacon();
+extern "C" void serene_lantern();
+extern "C" void subtle_orbit();
+extern "C" void lunar_ember();
+extern "C" void sable_meadow();
 
 int main() {
     square_value();
     sum_range();
     vector_reverse();
     pick_max();
-    quiet_beacon();
-    verdant_signal();
-    serene_orbit();
-    cedar_beacon();
+    digit_product();
+    geometric_sum();
+    serene_lantern();
+    subtle_orbit();
+    lunar_ember();
+    sable_meadow();
     return amber_grove();
 }
