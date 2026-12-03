@@ -48,11 +48,24 @@ void geometric_sum() {
     (void)acc;
 }
 
+void triangular_number() {
+    int n = 12;
+    int tri = n * (n + 1) / 2;
+    (void)tri;
+}
+
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
 extern "C" int amber_grove();
-extern "C" void serene_lantern();
-extern "C" void subtle_orbit();
-extern "C" void lunar_ember();
-extern "C" void sable_meadow();
+extern "C" void quiet_quartz();
+extern "C" void hidden_thicket();
+extern "C" void hidden_canyon();
+extern "C" void sable_canyon();
 
 int main() {
     square_value();
@@ -61,9 +74,11 @@ int main() {
     pick_max();
     digit_product();
     geometric_sum();
-    serene_lantern();
-    subtle_orbit();
-    lunar_ember();
-    sable_meadow();
+    triangular_number();
+    sum_pair();
+    quiet_quartz();
+    hidden_thicket();
+    hidden_canyon();
+    sable_canyon();
     return amber_grove();
 }
