@@ -61,11 +61,28 @@ void sum_pair() {
     (void)total;
 }
 
+void center_digit() {
+    int n = 98765;
+    int digits = 0;
+    int temp = n;
+    while (temp > 0) { digits += 1; temp /= 10; }
+    for (int i = 1; i < digits / 2; ++i) n /= 10;
+    int center = n % 10;
+    (void)center;
+}
+
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int amber_grove();
-extern "C" void quiet_quartz();
-extern "C" void hidden_thicket();
-extern "C" void hidden_canyon();
-extern "C" void sable_canyon();
+extern "C" void vivid_lantern();
+extern "C" void silver_beacon();
+extern "C" void ivory_canyon();
 
 int main() {
     square_value();
@@ -76,9 +93,10 @@ int main() {
     geometric_sum();
     triangular_number();
     sum_pair();
-    quiet_quartz();
-    hidden_thicket();
-    hidden_canyon();
-    sable_canyon();
+    center_digit();
+    count_multiples();
+    vivid_lantern();
+    silver_beacon();
+    ivory_canyon();
     return amber_grove();
 }
